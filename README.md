@@ -1,3 +1,17 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Kartik%20Mishra&fontSize=60&animation=fadeIn" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Web+Developer;Browser+Games+%26+Chrome+Extensions;Data+Structures+%26+Algorithms" />
+</p>
+
+<p align="center">
+  <a href="https://kartik1510m.github.io/Portfolio-Site/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/kartik-mishra-1510m"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="mailto:kartik.1510m@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" /></a>
+</p>
+
 # Hi, I'm Kartik Mishra 👋
 
 **Web developer from Indore, India.** I build things for the browser with JavaScript, HTML and CSS.
